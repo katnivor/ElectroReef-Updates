@@ -1,6 +1,6 @@
 {
-  "version": "41.6.2",
-  "download_url": "https://github.com/katnivor/ElectroReef-Updates/releases/download/v41.6.2/ElectroReef_Update_v41.6.2.zip",
-  "sha256": "d897a69959b18afb5940944f999adbbd4b3c52f88c9b92e0cdece6c79a0b4119",
+  "version": "41.6.3",
+  "download_url": "https://github.com/katnivor/ElectroReef-Updates/releases/download/v41.6.3/ElectroReef_Update_v41.6.3.zip",
+  "sha256": "cecd5861cdc2d7eaddee3ad54fc4dbe93d541bcf18618d2e6aee29d0ef2a5f25",
   "notes": "# Electro Reef v41.6.0 - Corregido el diseño adaptable de la ventana Programa Beta: los controles se distribuyen verticalmente para evitar solapamientos. - Añadida un área desplazable para el contenido del perfil, catálogo y feedback; las ventanas se ajustan al espacio disponible de pantalla. - Se mejora el ajuste de textos largos, correo de sesión y botones en resoluciones y escalados distintos. # Electro Reef v41.5 - Añadida pestaña Control entre Consumo eléctrico y Alarmas (sección preparada para futuras funciones). - Añadida conversión opcional Hanna HI736 de fósforo (P) ppb a fosfato (PO4) ppm mediante factor 3,066/1000, con confirmación previa. - Añadida indicación para gestionar eliminaciones desde Ver histórico. - Añadido aviso modal de copias de seguridad cuando no existe una copia correcta en los últimos 30 días; requiere marcar aceptación para continuar. - Se mantienen las funciones de histórico interactivo, consumo, mediciones y Data Manager interno de la base v40. ## v41.6.0 – Ajuste de identidad visual - Logotipo Electro Reef integrado con fondo transparente en la cabecera del Programa Beta y la barra superior."
 }
