@@ -1,6 +1,17 @@
 {
   "schema_version": 1,
   "channel": "testing",
-  "latest": null,
-  "versions": []
-}
+  "latest": "v42.0.0-beta.1",
+  "versions": [
+    {
+      "version": "v42.0.0-beta.1",
+      "title": "Electro Reef v42.0.0-beta.1",
+      "release_date": "2026-11-28T15:48:30+01:00",
+      "package_url": "https://github.com/katnivor/ElectroReef-Updates/releases/download/v42.0.0-beta.1/ElectroReef_Update_v42.0.0-beta.1.zip",
+      "package_size": 61585591,
+      "compatibility": "Windows x64",
+      "sha256": "d0a833338a96fe09ff9f708eea0f2b19b4f85d87954fbeb549c850a3cbe29481",
+      "notes": "# Electro Reef v42.0.0-beta.1\n\nPrimera compilación de integración con el Programa Beta.\n\n- Añadido acceso «Abrir Programa Beta» al final de la pantalla Acerca de.\n- Inicio de sesión integrado con Electro Reef Beta API (Cloudflare Worker).\n- Identificación de rol administrador/tester desde el servidor; el cliente no asigna permisos.\n- Perfil administrador: sincronización del catálogo desde `testing.json` y selección de versión principal recomendada.\n- Perfil tester: consulta de todas las versiones del catálogo, selección de paquete y envío de feedback (error, idea o general).\n- Descargas Beta verificadas mediante SHA-256 y entregadas al actualizador existente, que crea copia de seguridad y mantiene las protecciones de datos locales.\n- La gestión de usuarios, feedback y auditoría completa sigue en el portal web.\n- Corregida la versión mostrada en «Acerca de».\n\nEstado: integración inicial. Pendiente de pruebas funcionales en Windows, especialmente login persistente DPAPI, descarga real, instalación, arranque y rollback. No publicar como versión estable."
+    }
+  ]
+}\n
