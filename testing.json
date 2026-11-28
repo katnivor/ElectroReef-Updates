@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel": "testing",
-  "latest": "v41.6.4-beta.1",
+  "latest": "v41.6.4-beta.2",
   "versions": [
     {
       "version": "v41.6.0-beta.1",
@@ -32,6 +32,16 @@
       "compatibility": "Windows x64",
       "sha256": "41a96928f5cbc0d2a63bcafcd5f67e9444b1633f64fc134f4792a027387ebf3b",
       "notes": "## Testing – Indicadores visuales de umbrales\n\n- Los valores de Temperatura, Salinidad, pH, ORP, Magnesio, Calcio y KH del panel principal parpadean en rojo cuando quedan por debajo del mínimo o por encima del máximo configurado en «Umbrales de los parámetros del agua».\n- El parpadeo se actualiza con cada lectura del Apex y se aplica inmediatamente al guardar nuevos umbrales.\n- Al recuperar el valor un rango válido, el indicador vuelve al color verde habitual.\n- Si no hay lectura o se pierde la conexión, se desactiva el parpadeo y se muestra `--` cuando corresponda.\n\n# Electro Reef v41.6.0\n\n- Corregido el diseño adaptable de la ventana Programa Beta: los controles se distribuyen verticalmente para evitar solapamientos.\n- Añadida un área desplazable para el contenido del perfil, catálogo y feedback; las ventanas se ajustan al espacio disponible de pantalla.\n- Se mejora el ajuste de textos largos, correo de sesión y botones en resoluciones y escalados distintos.\n\n# Electro Reef v41.5\n\n- Añadida pestaña Control entre Consumo eléctrico y Alarmas (sección preparada para futuras funciones).\n- Añadida conversión opcional Hanna HI736 de fósforo (P) ppb a fosfato (PO4) ppm mediante factor 3,066/1000, con confirmación previa.\n- Añadida indicación para gestionar eliminaciones desde Ver histórico.\n- Añadido aviso modal de copias de seguridad cuando no existe una copia correcta en los últimos 30 días; requiere marcar aceptación para continuar.\n- Se mantienen las funciones de histórico interactivo, consumo, mediciones y Data Manager interno de la base v40.\n\n\n## v41.6.0 – Ajuste de identidad visual\n- Logotipo Electro Reef integrado con fondo transparente en la cabecera del Programa Beta y la barra superior."
+    },
+    {
+      "version": "v41.6.4-beta.2",
+      "title": "Electro Reef v41.6.4-beta.2",
+      "release_date": "2026-11-28T19:55:13+01:00",
+      "package_url": "https://github.com/katnivor/ElectroReef-Updates/releases/download/v41.6.4-beta.2/ElectroReef_Update_v41.6.4-beta.2.zip",
+      "package_size": 62115870,
+      "compatibility": "Windows x64",
+      "sha256": "9fd61529d1c6a6f4042908ef78edb5063f1f96d14641d8b7e371a2013666e9ac",
+      "notes": "# ReefNexus v41.6.4-beta.2\n\n- Rebranding de la aplicación a ReefNexus, con nuevo icono y logotipo.\n- Nombre del acuario configurable desde el primer inicio.\n- Banner del acuario personalizable, con eslogan fijo.\n- Estados de salidas informativos en Inicio y control interactivo en Control.\n- Configurar nombres de salidas junto a Probar conexión.\n- Medidor de espacio ocupado por copias válidas.\n\n## Testing – Indicadores visuales de umbrales\n\n- Los valores de Temperatura, Salinidad, pH, ORP, Magnesio, Calcio y KH del panel principal parpadean en rojo cuando quedan por debajo del mínimo o por encima del máximo configurado en «Umbrales de los parámetros del agua».\n- El parpadeo se actualiza con cada lectura del Apex y se aplica inmediatamente al guardar nuevos umbrales.\n- Al recuperar el valor un rango válido, el indicador vuelve al color verde habitual.\n- Si no hay lectura o se pierde la conexión, se desactiva el parpadeo y se muestra `--` cuando corresponda.\n\n# Electro Reef v41.6.0\n\n- Corregido el diseño adaptable de la ventana Programa Beta: los controles se distribuyen verticalmente para evitar solapamientos.\n- Añadida un área desplazable para el contenido del perfil, catálogo y feedback; las ventanas se ajustan al espacio disponible de pantalla.\n- Se mejora el ajuste de textos largos, correo de sesión y botones en resoluciones y escalados distintos.\n\n# Electro Reef v41.5\n\n- Añadida pestaña Control entre Consumo eléctrico y Alarmas (sección preparada para futuras funciones).\n- Añadida conversión opcional Hanna HI736 de fósforo (P) ppb a fosfato (PO4) ppm mediante factor 3,066/1000, con confirmación previa.\n- Añadida indicación para gestionar eliminaciones desde Ver histórico.\n- Añadido aviso modal de copias de seguridad cuando no existe una copia correcta en los últimos 30 días; requiere marcar aceptación para continuar.\n- Se mantienen las funciones de histórico interactivo, consumo, mediciones y Data Manager interno de la base v40.\n\n\n## v41.6.0 – Ajuste de identidad visual\n- Logotipo Electro Reef integrado con fondo transparente en la cabecera del Programa Beta y la barra superior."
     }
   ]
 }
